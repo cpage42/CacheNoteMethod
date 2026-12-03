@@ -38,6 +38,8 @@ canvas: https://courses.fortlewis.edu/courses/36144
 4. [[Complex Eigenvalues Continued]]
 5. [[Nonhomogeneous Systems]] (Lebl 3.9, first-order methods)
 
+**Exam review:** [[Exam 1 Review]] · [[Exam 2 Review]] · [[Final Review]] · [[Review Solutions]]
+
 Tools: [[Eigen Calculator & DEch]] · Scratch: [[Phase planes scratch]] · Flashcards: [[Flashcards - MATH 327]]
 
 ## All notes
