@@ -1,0 +1,9 @@
+.graph-view.color-fill { color: #8b93a1; }
+.graph-view.color-fill-focused { color: #ffffff; }
+.graph-view.color-fill-highlight { color: #ffd166; }
+.graph-view.color-line { color: rgba(140,150,170,0.25); }
+.graph-view.color-line-highlight { color: #ffd166; }
+.graph-view.color-text { color: #d9dee7; }
+.graph-view.color-circle { color: #ffd166; }
+.theme-dark .workspace-leaf-content[data-type="graph"] .view-content { background: radial-gradient(circle at 50% 40%, #1c2333 0%, #0d1117 75%); }
+.theme-light .workspace-leaf-content[data-type="graph"] .view-content { background: radial-gradient(circle at 50% 40%, #ffffff 0%, #eef1f6 80%); }

@@ -1,4 +1,7 @@
 {
   "cssTheme": "Obsidian gruvbox",
-  "showRibbon": true
+  "showRibbon": true,
+  "enabledCssSnippets": [
+    "graph-pretty"
+  ]
 }

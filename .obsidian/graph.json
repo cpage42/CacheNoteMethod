@@ -1,6 +1,6 @@
 {
   "collapse-filter": false,
-  "search": "-path:Archive -path:Templates",
+  "search": "-path:\"_To Delete\" -path:_System",
   "showTags": false,
   "showAttachments": false,
   "hideUnresolved": true,
@@ -8,65 +8,79 @@
   "collapse-color-groups": false,
   "colorGroups": [
     {
-      "query": "path:\"Classes/MATH 327\"",
-      "color": {
-        "a": 1,
-        "rgb": 2783446
-      }
-    },
-    {
-      "query": "path:\"Classes/PHYS 218\"",
-      "color": {
-        "a": 1,
-        "rgb": 15427636
-      }
-    },
-    {
-      "query": "path:\"Classes/CHEM 151 Lab\"",
-      "color": {
-        "a": 1,
-        "rgb": 2078120
-      }
-    },
-    {
-      "query": "path:\"Classes/CHEM 151\"",
-      "color": {
-        "a": 1,
-        "rgb": 3187820
-      }
-    },
-    {
-      "query": "path:\"Classes/COMP 250\"",
-      "color": {
-        "a": 1,
-        "rgb": 9326278
-      }
-    },
-    {
-      "query": "path:Guides",
-      "color": {
-        "a": 1,
-        "rgb": 9079173
-      }
-    },
-    {
       "query": "file:\"Home\"",
       "color": {
         "a": 1,
-        "rgb": 15058003
+        "rgb": 16117990
+      }
+    },
+    {
+      "query": "path:\"School/MATH 327\"",
+      "color": {
+        "a": 1,
+        "rgb": 6000111
+      }
+    },
+    {
+      "query": "path:\"School/PHYS 218\"",
+      "color": {
+        "a": 1,
+        "rgb": 15898954
+      }
+    },
+    {
+      "query": "path:\"School/CHEM 151 Lab\"",
+      "color": {
+        "a": 1,
+        "rgb": 3065014
+      }
+    },
+    {
+      "query": "path:\"School/CHEM 151/\"",
+      "color": {
+        "a": 1,
+        "rgb": 7327639
+      }
+    },
+    {
+      "query": "path:\"School/COMP 250\"",
+      "color": {
+        "a": 1,
+        "rgb": 12282841
+      }
+    },
+    {
+      "query": "file:\"Finals Checklist\"",
+      "color": {
+        "a": 1,
+        "rgb": 16765286
+      }
+    },
+    {
+      "query": "path:Tutoring",
+      "color": {
+        "a": 1,
+        "rgb": 15753874
+      }
+    },
+    {
+      "query": "path:Personal",
+      "color": {
+        "a": 1,
+        "rgb": 15911244
       }
     }
   ],
   "collapse-display": false,
   "showArrow": false,
-  "textFadeMultiplier": -0.8,
-  "nodeSizeMultiplier": 1.4,
-  "lineSizeMultiplier": 0.7,
+  "textFadeMultiplier": -1.2,
+  "nodeSizeMultiplier": 1.6,
+  "lineSizeMultiplier": 0.5,
   "collapse-forces": false,
-  "centerStrength": 0.35,
-  "repelStrength": 14,
-  "linkStrength": 0.8,
-  "linkDistance": 130,
-  "scale": 0.11979970379902762,
+  "centerStrength": 0.5,
+  "repelStrength": 12,
+  "linkStrength": 1,
+  "linkDistance": 160,
+  "scale": 0.20780039614985746,
   "close": true
 }

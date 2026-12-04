@@ -40,21 +40,20 @@ Fall 2026 · Fort Lewis College
 | **Wed 12/9, 9:45–11:45 AM** | **PHYS 218 final** |
 
 ## Study
-- Flashcards: [[Flashcards - PHYS 218 Electrostatics (Ch 5-8)]] · [[Flashcards - PHYS 218 Circuits (Ch 9-10)]] · [[Flashcards - PHYS 218 Magnetism (Ch 11-16)]] · [[Flashcards - MATH 327]] · [[Flashcards - CHEM 151]]. Click the cards icon in the left sidebar and pick a deck (`physics` has `electrostatics`, `circuits` and `magnetism` inside it).
-- PHYS 218 chapter notes, Ch 5–16 (formulas section by section): start at [[Ch 05 - Electric Charges and Fields]] or see the table in [[PHYS 218]]
-- [[Physics Intuition - Ch 5-10]]: PHYS 218 intuition guide, the why behind charges, fields, potential, capacitors and circuits
-- [[Exam 2 Review - Ch 8-10]]: PHYS 218 Exam 2 review (Ch 8–10: capacitance and circuits) with derivations, a practice exam and an answer key
-- [[Quiz Prep - HW 9.2 and 10.1]] · [[Quiz Prep - HW 10.2 and 10.3]] · [[Quiz Prep - HW 10.4 and 10.5]]: PHYS 218 practice quizzes with answer keys
-- [[Eigen Calculator & DEch]]: eigenvalues, general solutions and a DE solution checker (MATH 327)
+- Flashcards: [[1 Electrostatics|Electrostatics]] · [[2 Circuits|Circuits]] · [[3 Magnetism|Magnetism]] · [[MATH Flashcards]] · [[CHEM Flashcards]]. Click the cards icon in the left sidebar and pick a deck (`physics` has `electrostatics`, `circuits` and `magnetism` inside it).
+- PHYS 218 chapter notes, Ch 5–16 (formulas section by section): start at [[Ch 05 Charges and Fields]] or see the table in [[PHYS 218]]
+- [[05-10 Intuition|Intuition Ch 5-10]]: PHYS 218 intuition guide, the why behind charges, fields, potential, capacitors and circuits
+- [[Ch 8-10 Review]]: PHYS 218 Exam 2 review (Ch 8–10: capacitance and circuits) with derivations, a practice exam and an answer key
+- [[09.2-10.1 Quiz Prep|Quiz Prep 9.2-10.1]] · [[10.2-10.3 Quiz Prep|Quiz Prep 10.2-10.3]] · [[10.4-10.5 Quiz Prep|Quiz Prep 10.4-10.5]]: PHYS 218 practice quizzes with answer keys
+- [[Eigen Calculator]]: eigenvalues, general solutions and a DE solution checker (MATH 327)
 
 ## Tutoring
 - [[Lia]] (AP Precalc): Unit 1 refresher (notes 1–4) · test prep (5 - Test Review 1.1-1.6, 6 - Test Review 5.1-5.3, 7 - In-Person Worksheet) · printable PDFs
 
 ## Observatory
-- [[Telescope Operation]]: draft procedure from the first walkthrough (gaps marked ❓)
 
 ## Guides
-- [[START HERE - Shortcuts]]: Latex Suite math shortcuts, plus practice challenges
+- [[Shortcuts]]: Latex Suite math shortcuts, plus practice challenges
 - [[Plugin Guide]]: Desmos, TikZ circuits, flashcards, Dataview, templates
 
 ## Vault layout

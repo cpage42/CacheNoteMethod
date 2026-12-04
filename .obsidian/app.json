@@ -1,7 +1,7 @@
 {
   "livePreview": true,
   "showLineNumber": false,
-  "attachmentFolderPath": "attachments",
+  "attachmentFolderPath": "_System/attachments",
   "newFileLocation": "current",
   "userIgnoreFilters": [],
   "alwaysUpdateLinks": true,
