@@ -53,6 +53,7 @@ One page per textbook chapter: the main ideas section by section, boxed formulas
 ## Study
 | | |
 |---|---|
+| **Exam walkthroughs** | [[Exam 1 Walkthrough]] · [[Exam 2 Walkthrough]] · [[Exam 3 Walkthrough]]: every problem worked, with the why |
 | **Exam 2 (done 10/13)** | Archived in Exams/Exam 2: [[Ch 8-10 Review]] · [[08-10 Exam 2 Sheet|Exam 2 Sheet]] · [[Sample Exam]] · [[Past Exams Key]] · [[Practice B]] · [[Practice C (Symbolic)]] · [[Practice D]] |
 | **Exam 3 (Tue 11/3, Ch 11–13)** | *prep notes go here* |
 | **Exam corrections** | [[Exam 1 Corrections]] (Ch 5–8) |
